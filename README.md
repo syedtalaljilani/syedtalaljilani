@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://www.linkedin.com/in/syedtalaljilani/"><img src="c1.svg" width="100%" alt="Syed Talal Jilani, Senior AI Engineer for startups. I build the whole AI product alone: model, backend, web, mobile and launch." /></a>
+<a href="https://www.linkedin.com/in/syedtalaljilani/"><img src="d1.svg" width="100%" alt="Syed Talal Jilani, Senior AI Engineer for startups. I build the whole AI product alone: model, backend, web, mobile and launch." /></a>
 <img src="a2.svg" width="100%" alt="What I can own, and selected work: HR OS, Evyol Agri AI, Me AI Assistant, GatherNow" />
-<img src="a3.svg" width="100%" alt="Experience: Senior AI Engineer at Evyol Group, Full Stack Developer at AAM Tech Hub" />
+<img src="d3.svg" width="100%" alt="Experience: Senior AI Engineer at Evyol Group (Nov 2025 to Nov 2026), Full Stack Developer at AAM Tech Hub" />
 <img src="a4.svg" width="100%" alt="Education and volunteer work" />
 <img src="c5.svg" width="100%" alt="Stack: AI/ML, backend, web, mobile, DevOps (Linux, VPS, Nginx, Cloudflare)" />
 <img src="a6.svg" width="100%" alt="Have an AI product to ship? Send me the problem and the timeline." />
